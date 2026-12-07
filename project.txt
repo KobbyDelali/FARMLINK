@@ -1,0 +1,60 @@
+farmlink/
+├── server/
+│   ├── package.json
+│   ├── .env.example
+│   ├── src/
+│   │   ├── index.js
+│   │   ├── db.js
+│   │   ├── schema.sql
+│   │   ├── seed.js
+│   │   ├── middleware/auth.js
+│   │   ├── routes/
+│   │   │   ├── auth.js
+│   │   │   ├── products.js
+│   │   │   ├── orders.js
+│   │   │   ├── weather.js
+│   │   │   ├── alerts.js
+│   │   │   ├── messages.js
+│   │   │   ├── notifications.js
+│   │   │   └── admin.js
+│   │   └── jobs/weatherAlertJob.js
+└── client/
+    ├── package.json
+    ├── vite.config.js
+    ├── tailwind.config.js
+    ├── postcss.config.js
+    ├── index.html
+    └── src/
+        ├── main.jsx
+        ├── App.jsx
+        ├── index.css
+        ├── api.js
+        ├── auth.jsx
+        ├── components/
+        │   ├── Navbar.jsx
+        │   ├── DashboardLayout.jsx
+        │   ├── StatCard.jsx
+        │   ├── ProtectedRoute.jsx
+        │   ├── ProductCard.jsx
+        │   └── Modal.jsx
+        └── pages/
+            ├── Landing.jsx
+            ├── Login.jsx
+            ├── Register.jsx
+            ├── farmer/FarmerDashboard.jsx
+            ├── farmer/AddProduce.jsx
+            ├── farmer/MyListings.jsx
+            ├── farmer/IncomingOrders.jsx
+            ├── farmer/Inventory.jsx
+            ├── farmer/Weather.jsx
+            ├── farmer/WeatherAlerts.jsx
+            ├── buyer/Browse.jsx
+            ├── buyer/ProductDetail.jsx
+            ├── buyer/Cart.jsx
+            ├── buyer/MyOrders.jsx
+            ├── buyer/PreOrders.jsx
+            ├── buyer/NearbyFarmers.jsx
+            ├── shared/Messages.jsx
+            ├── shared/Notifications.jsx
+            ├── shared/Profile.jsx
+            └── admin/AdminDashboard.jsx
